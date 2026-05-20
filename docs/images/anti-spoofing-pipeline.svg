@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Anti-spoofing pipeline">
+  <rect width="1200" height="520" rx="24" fill="#0f1720"/>
+  <text x="48" y="62" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="34" font-weight="700">Anti-spoofing pipeline</text>
+  <text x="48" y="92" fill="#9fb2c3" font-family="Segoe UI, Arial" font-size="18">Multiple independent signals block phone, display and printed-photo replay attempts.</text>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7f92"/>
+    </marker>
+  </defs>
+  <g font-family="Segoe UI, Arial">
+    <rect x="48" y="150" width="170" height="110" rx="14" fill="#17212c" stroke="#33485c"/>
+    <text x="78" y="194" fill="#e2e8f0" font-size="20" font-weight="700">Video frame</text>
+    <text x="78" y="225" fill="#94a3b8" font-size="15">camera / file / HTTP</text>
+    <rect x="270" y="150" width="170" height="110" rx="14" fill="#17212c" stroke="#33485c"/>
+    <text x="300" y="194" fill="#e2e8f0" font-size="20" font-weight="700">Face box</text>
+    <text x="300" y="225" fill="#94a3b8" font-size="15">OpenCV detector</text>
+    <rect x="492" y="120" width="214" height="80" rx="14" fill="#13251b" stroke="#2f7d4f"/>
+    <text x="522" y="154" fill="#bbf7d0" font-size="18" font-weight="700">MiniFASNet</text>
+    <text x="522" y="180" fill="#86efac" font-size="14">live / spoof score</text>
+    <rect x="492" y="220" width="214" height="80" rx="14" fill="#17223a" stroke="#3b82f6"/>
+    <text x="522" y="254" fill="#bfdbfe" font-size="18" font-weight="700">Display carrier</text>
+    <text x="522" y="280" fill="#93c5fd" font-size="14">screen / photo plane</text>
+    <rect x="492" y="320" width="214" height="80" rx="14" fill="#271a12" stroke="#f59e0b"/>
+    <text x="522" y="354" fill="#fde68a" font-size="18" font-weight="700">YOLOX phone</text>
+    <text x="522" y="380" fill="#fbbf24" font-size="14">COCO cell phone</text>
+    <rect x="770" y="150" width="180" height="110" rx="14" fill="#2c161c" stroke="#ef4444"/>
+    <text x="804" y="194" fill="#fecaca" font-size="20" font-weight="700">Decision</text>
+    <text x="804" y="225" fill="#fca5a5" font-size="15">strict block if spoof</text>
+    <rect x="1000" y="150" width="152" height="110" rx="14" fill="#17212c" stroke="#33485c"/>
+    <text x="1030" y="194" fill="#e2e8f0" font-size="20" font-weight="700">Event</text>
+    <text x="1030" y="225" fill="#94a3b8" font-size="15">log + snapshot</text>
+  </g>
+  <g stroke="#6b7f92" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M218 205 H270"/>
+    <path d="M440 205 C462 205 462 160 492 160"/>
+    <path d="M440 205 H492"/>
+    <path d="M440 205 C462 205 462 360 492 360"/>
+    <path d="M706 160 C740 160 740 205 770 205"/>
+    <path d="M706 260 C740 260 740 205 770 205"/>
+    <path d="M706 360 C740 360 740 205 770 205"/>
+    <path d="M950 205 H1000"/>
+  </g>
+  <text x="48" y="462" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="17">Scores are written to events: spoof, live, screen, display and phone.</text>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "name": "diploma-surveillance",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "nlohmann-json",
+    "libpq",
+    {
+      "name": "pkgconf",
+      "host": true
+    },
+    {
+      "name": "opencv4",
+      "default-features": false,
+      "features": [
+        "calib3d",
+        "dnn",
+        "dshow",
+        "fs",
+        "highgui",
+        "jpeg",
+        "msmf",
+        "png",
+        "thread",
+        "tiff",
+        "webp",
+        "win32ui"
+      ]
+    },
+    {
+      "name": "qtbase",
+      "default-features": false,
+      "features": [
+        "widgets"
+      ]
+    }
+  ]
+}

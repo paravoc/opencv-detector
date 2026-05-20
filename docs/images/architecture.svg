@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Application architecture">
+  <rect width="1200" height="620" rx="24" fill="#101820"/>
+  <text x="48" y="62" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="34" font-weight="700">Application architecture</text>
+  <defs>
+    <marker id="arrowArch" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7f92"/>
+    </marker>
+  </defs>
+  <g font-family="Segoe UI, Arial" font-size="17">
+    <rect x="56" y="120" width="250" height="110" rx="14" fill="#17212c" stroke="#33485c"/>
+    <text x="86" y="158" fill="#f8fafc" font-size="21" font-weight="700">Configuration</text>
+    <text x="86" y="188" fill="#94a3b8">YAML / JSON loader</text>
+    <rect x="56" y="278" width="250" height="110" rx="14" fill="#17212c" stroke="#33485c"/>
+    <text x="86" y="316" fill="#f8fafc" font-size="21" font-weight="700">Video workers</text>
+    <text x="86" y="346" fill="#94a3b8">camera, file, HTTP, RTSP</text>
+    <rect x="386" y="120" width="288" height="110" rx="14" fill="#12251b" stroke="#22c55e"/>
+    <text x="416" y="158" fill="#dcfce7" font-size="21" font-weight="700">Recognition</text>
+    <text x="416" y="188" fill="#86efac">face detection + embeddings</text>
+    <rect x="386" y="278" width="288" height="110" rx="14" fill="#17223a" stroke="#3b82f6"/>
+    <text x="416" y="316" fill="#dbeafe" font-size="21" font-weight="700">Anti-spoofing</text>
+    <text x="416" y="346" fill="#93c5fd">liveness, display, phone</text>
+    <rect x="754" y="120" width="250" height="110" rx="14" fill="#271a12" stroke="#f59e0b"/>
+    <text x="784" y="158" fill="#ffedd5" font-size="21" font-weight="700">Services</text>
+    <text x="784" y="188" fill="#fdba74">snapshots + orchestration</text>
+    <rect x="754" y="278" width="250" height="110" rx="14" fill="#241426" stroke="#c084fc"/>
+    <text x="784" y="316" fill="#f3e8ff" font-size="21" font-weight="700">Storage</text>
+    <text x="784" y="346" fill="#d8b4fe">PostgreSQL + pgvector</text>
+    <rect x="386" y="446" width="288" height="96" rx="14" fill="#17212c" stroke="#33485c"/>
+    <text x="416" y="486" fill="#f8fafc" font-size="21" font-weight="700">Qt6 Widgets UI</text>
+    <text x="416" y="516" fill="#94a3b8">dashboard, dialogs, event log</text>
+  </g>
+  <g stroke="#6b7f92" stroke-width="3" fill="none" marker-end="url(#arrowArch)">
+    <path d="M306 175 H386"/>
+    <path d="M306 333 H386"/>
+    <path d="M674 175 H754"/>
+    <path d="M674 333 H754"/>
+    <path d="M530 388 V446"/>
+    <path d="M879 230 V278"/>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+# Public demo configuration.
+# Uses the generated demo video by default and contains no real camera credentials.
+
+application_name: "OpenCV Detector"
+
+database:
+  host: "127.0.0.1"
+  port: 5432
+  name: "opencv_detector"
+  user: "opencv_detector"
+  password: "opencv_detector"
+  sslmode: "disable"
+  sync_watchlist_on_startup: true
+
+cameras:
+  - id: 1
+    name: "Demo video"
+    kind: "video_file"
+    enabled: true
+    value: "data/samples/demo_faces.avi"
+
+  - id: 2
+    name: "Local webcam"
+    kind: "camera_index"
+    enabled: false
+    camera_index: 0
+
+detection:
+  process_every_nth_frame: 1
+  recognition_threshold: 0.62
+  stable_face_seconds: 1
+  event_cooldown_seconds: 6
+  min_face_size: 80
+  save_unknown_faces: true
+  cascade_path: "assets/models/haarcascade_frontalface_default.xml"
+
+anti_spoofing:
+  enabled: true
+  model_path: "assets/models/MiniFASNetV2.onnx"
+  secondary_model_path: "assets/models/MiniFASNetV1SE.onnx"
+  phone_model_path: "assets/models/object_detection_yolox_2022nov_int8.onnx"
+  spoof_threshold: 0.55
+  live_threshold: 0.60
+  crop_scale: 2.7
+  secondary_crop_scale: 4.0
+  screen_check_enabled: true
+  screen_threshold: 0.32
+  display_detection_enabled: true
+  display_threshold: 0.30
+  display_search_scale: 7.5
+  phone_detection_enabled: true
+  phone_confidence_threshold: 0.35
+  phone_nms_threshold: 0.45
+  phone_face_overlap_threshold: 0.12
+  block_spoofed_faces: true
+
+storage:
+  watchlist_directory: "data/watchlist"
+  snapshots_directory: "data/runtime/snapshots"
+
+ui:
+  primary_camera_id: 1
+  refresh_interval_ms: 33

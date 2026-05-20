@@ -1,0 +1,47 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 26,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "windows-vcpkg-base",
+      "hidden": true,
+      "generator": "Visual Studio 18 2026",
+      "architecture": {
+        "value": "x64",
+        "strategy": "set"
+      },
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_INSTALLED_DIR": "${sourceDir}/out/vcpkg_installed"
+      }
+    },
+    {
+      "name": "windows-vcpkg-debug",
+      "displayName": "Windows Debug (MSVC + vcpkg)",
+      "inherits": "windows-vcpkg-base",
+      "binaryDir": "${sourceDir}/out/build/debug"
+    },
+    {
+      "name": "windows-vcpkg-release",
+      "displayName": "Windows Release (MSVC + vcpkg)",
+      "inherits": "windows-vcpkg-base",
+      "binaryDir": "${sourceDir}/out/build/release"
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "build-debug",
+      "configurePreset": "windows-vcpkg-debug",
+      "configuration": "Debug"
+    },
+    {
+      "name": "build-release",
+      "configurePreset": "windows-vcpkg-release",
+      "configuration": "Release"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Build output
+out/
+build/
+Debug/
+Release/
+x64/
+.vs/
+
+# Runtime data
+data/runtime/
+data/samples/*.avi
+data/watchlist/*/
+!data/watchlist/README.md
+!data/watchlist/.gitkeep
+
+# Local configuration
+*.user
+*.suo
+*.rsuser
+*.log
+
+# Optional local demo sources
+assets/demo/source_lena.jpg
+assets/demo/source_guest.jpg
+
+# Temporary files
+.codex_tmp/
+*.tmp
+~$*
